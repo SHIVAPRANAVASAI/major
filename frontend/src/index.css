@@ -759,6 +759,12 @@ body {
   align-items: start;
 }
 
+.grid-2-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
 @media (max-width: 1000px) {
   .grid-2 {
     grid-template-columns: 1fr;

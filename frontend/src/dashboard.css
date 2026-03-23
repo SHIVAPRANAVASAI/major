@@ -1,0 +1,110 @@
+/* Dashboard Extensions */
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+@media (max-width: 900px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.dash-left, .dash-right {
+  display: flex;
+  flex-direction: column;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.stat-card {
+  padding: 1.2rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  border-left: 4px solid transparent;
+}
+
+.stat-card.bg-blue {
+  border-left-color: var(--blue);
+  background: linear-gradient(90deg, rgba(56, 189, 248, 0.08) 0%, transparent 100%), var(--bg-elevated);
+}
+
+.stat-card.bg-red {
+  border-left-color: var(--rose);
+  background: linear-gradient(90deg, rgba(251, 113, 133, 0.08) 0%, transparent 100%), var(--bg-elevated);
+}
+
+.stat-card.bg-green {
+  border-left-color: var(--primary);
+  background: linear-gradient(90deg, rgba(6, 255, 165, 0.08) 0%, transparent 100%), var(--bg-elevated);
+}
+
+.stat-card.bg-gray {
+  border-left-color: var(--text-2);
+  background: linear-gradient(90deg, rgba(148, 163, 184, 0.08) 0%, transparent 100%), var(--bg-elevated);
+}
+
+.stat-icon {
+  font-size: 2rem;
+}
+
+.stat-title {
+  font-size: 0.75rem;
+  color: var(--text-3);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+}
+
+.stat-value {
+  font-size: 1.8rem;
+  font-weight: 800;
+  font-family: 'JetBrains Mono', monospace;
+  color: var(--text);
+  line-height: 1.2;
+}
+
+.result-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  margin-top: 1rem;
+}
+
+.res-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8rem;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: var(--r-sm);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.res-label {
+  font-size: 0.8rem;
+  color: var(--text-2);
+}
+
+.res-val {
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.hi-blue { color: var(--blue); }
+.hi-rose { color: var(--rose); }
+.hi-green { color: var(--primary); }
+.hi-amber { color: var(--amber); }
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

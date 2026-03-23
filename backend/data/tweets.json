@@ -1,0 +1,63 @@
+[
+  {
+    "tweet": "I got covaxin yesterday and now I have a terrible fever and pain.",
+    "vaccine": "covaxin",
+    "sideEffect": [
+      "fever",
+      "pain"
+    ],
+    "sentiment": "negative",
+    "timestamp": "2023-10-27T10:00:00.000000"
+  },
+  {
+    "tweet": "Just took my pfizer booster. Feeling safe and protected!",
+    "vaccine": "pfizer",
+    "sideEffect": [],
+    "sentiment": "positive",
+    "timestamp": "2023-10-27T11:00:00.000000"
+  },
+  {
+    "tweet": "Got covishield. No major side effects, just slight headache.",
+    "vaccine": "covishield",
+    "sideEffect": [
+      "headache"
+    ],
+    "sentiment": "negative",
+    "timestamp": "2023-10-27T11:30:00.000000"
+  },
+  {
+    "tweet": "Vaccination done.",
+    "vaccine": "unknown",
+    "sideEffect": [],
+    "sentiment": "neutral",
+    "timestamp": "2023-10-27T12:00:00.000000"
+  },
+  {
+    "tweet": "i took covaxin yesterday and i have some cold",
+    "vaccine": "covaxin",
+    "sideEffect": [],
+    "sentiment": "neutral",
+    "semanticReady": true,
+    "timestamp": "2026-03-13T22:01:59.927854"
+  },
+  {
+    "tweet": "i have some headache and also took covaxin",
+    "vaccine": "covaxin",
+    "sideEffect": [
+      "headache"
+    ],
+    "sentiment": "neutral",
+    "semanticReady": true,
+    "timestamp": "2026-03-13T22:03:08.910370"
+  },
+  {
+    "tweet": "i took covaxin yesterday and i have some pain\n",
+    "vaccine": "covaxin",
+    "sideEffect": [
+      "pain"
+    ],
+    "sentiment": "negative",
+    "semanticReady": true,
+    "timestamp": "2026-03-13T22:10:07.798492"
+  }
+]
